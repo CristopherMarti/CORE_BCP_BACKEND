@@ -1,0 +1,16 @@
+# Entornos virtuales
+venv/
+.venv/
+env/
+
+# Archivos de Python
+__pycache__/
+*.pyc
+
+# Variables de entorno (¡NUNCA SUBIR EL .ENV A GITHUB!)
+.env
+
+# Logs y basura
+*.log
+_flujo_err.txt
+_schema.txt
